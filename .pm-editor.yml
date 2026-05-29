@@ -1,0 +1,21 @@
+# PM Page Editor config for FlowBoard landing page
+# See .cursor/skills/pm-landing-page-editor/config-reference.md for all options
+
+pages:
+  landing: src/components/
+
+styling: tailwind
+
+pr:
+  base_branch: master
+  branch_prefix: content/
+  labels:
+    - content-change
+
+verify:
+  build: npm run build
+
+protected:
+  - vite.config.js
+  - src/main.jsx
+  - .env*
