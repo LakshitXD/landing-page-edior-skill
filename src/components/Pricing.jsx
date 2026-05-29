@@ -15,7 +15,7 @@ const plans = [
   },
   {
     name: "Pro",
-    price: "12",
+    price: "15",
     description: "For growing teams that need more power",
     features: [
       "Unlimited team members",
